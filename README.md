@@ -65,5 +65,5 @@ Each team will continue working on the parts originally planned in the spec, whe
 
 | `EmptyQueueException.java` | Blake | wrote |
 
-GenAI Note: We used it as a co-teammate and asking it for more efficient ways to approach different parts of the MVC. We also used it to help out on the displyaMenu method of the library controller to make it efficient.
+GenAI Note: We used it as a co-teammate and asking it for more efficient ways to approach different parts of the MVC. We also used it to help out on the displyaMenu method of the library controller to make it efficient. It has not been used, however, since our D4.
 
